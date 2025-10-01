@@ -1,0 +1,16 @@
+<Form [formGroup]="addressForm" (ngSubmit)="checkout()">
+  <div class="mb-3">
+        <label class="text-green-700 block mb-2 text-sm font-medium">Details :</label>
+        <input formControlName="details" type="text" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:placeholder-gray-400 dark:focus:ring-green-500 dark:focus:border-green-500" required />
+  </div>
+  <div class="mb-3">
+        <label class="text-green-700 block mb-2 text-sm font-medium">Phone :</label>
+        <input formControlName="phone" type="text" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:placeholder-gray-400 dark:focus:ring-green-500 dark:focus:border-green-500" required />
+  </div>
+  <div class="mb-3">
+        <label class="text-green-700 block mb-2 text-sm font-medium">City :</label>
+        <input formControlName="city" type="text" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:placeholder-gray-400 dark:focus:ring-green-500 dark:focus:border-green-500" required />
+  </div>
+
+  <button type="submit" class="p-2 rounded cursor-pointer disabled:cursor-not-allowed disabled:bg-green-300 text-white bg-green-700">Checkout</button>
+</Form>
